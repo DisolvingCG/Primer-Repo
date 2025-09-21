@@ -1,0 +1,89 @@
+body{
+    background: rgb(2,0,36);
+    background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,0.4234943977591037) 20%, rgba(6,173,140,1) 39%, rgba(181,185,4,1) 58%, rgba(198,95,95,1) 78%, rgba(0,212,255,1) 100%);
+    background-size: 100%;
+   
+}
+.textis{
+    font-family: "FuentYo";
+    font-family: "FSnow";
+    font-family: "F2ds";
+}
+
+.lorem{
+    font-family: "lor";
+}
+
+@font-face {
+    font-family: lor;
+    src: url(Media/fuentes/Micro5-Regular.ttf);
+}
+
+@font-face {
+    font-family: FuentYo;
+    src: url(Media/fuentes/KGRedHandsOutline.ttf);
+    
+}
+
+@font-face {
+    font-family: FSnow;
+    src: url(Media/fuentes/KGRedHands.ttf);
+}
+
+@font-face {
+    font-family: F2ds;
+    src: url(Media/fuentes/Akira\ Expanded\ Demo.otf);
+}
+
+.fondoblanco{
+    background-color: rgb(6, 143, 255);
+    border-radius: 15px;
+}
+
+.bordeclaro{
+    border: 20px solid rgb(0, 26, 255);
+}
+
+.imagenEst{
+    width: 100px;
+    text-align: center;
+    
+}
+
+.textoF{
+    background-color: rgb(0, 0, 0);
+    text-align: center;
+    color: rgb(42, 125, 233);
+    padding-top: 16px;
+    padding-bottom: 1em;
+    border-radius: 15px 15px 10px 10px;
+
+
+}
+
+.ParraF{
+    margin: 0px;
+    font-size: 20px;
+    font-family: "FSnow";
+}
+
+.title{
+    font-size: 50px;
+    font-family: "F2ds";
+    color: rgb(0, 91, 170);
+}
+
+.subt{
+    text-align: center;
+    font-family: "F2ds";
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 40px;
+    color: white;
+}
+
+.imgF{
+    background-image: url(Media/FAVICON.webp);
+    padding: 20px;
+    width: 100%;
+}
